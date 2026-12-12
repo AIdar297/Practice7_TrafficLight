@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Practice7_TrafficLight</string>
+    <string name="red">Красный</string>
+    <string name="yellow">Желтый</string>
+    <string name="green">Зеленый</string>
+    <string name="auto">Авто</string>
+    <string name="timer_default">0</string>
+</resources>
